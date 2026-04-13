@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "AI Writing Pro",
+    "badge": "Best Seller",
+    "description": "Generate high-quality content, blogs, and marketing copy in seconds with advanced AI.",
+    "price": 29,
+    "feature1": "Unlimited AI generations",
+    "feature2": "50+ writing templates",
+    "feature3": "Grammar checker",
+    "image": "https://cdn-icons-png.freepik.com/512/10266/10266594.png"
+  },
+  {
+    "id": 2,
+    "name": "Design Templates Pack",
+    "badge": "Popular",
+    "description": "2000+ premium templates for social media, presentations, and marketing materials.",
+    "price": 49,
+    "feature1": "2000+ templates",
+    "feature2": "Monthly updates",
+    "feature3": "Commercial license",
+    "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaa-5D5QcMnXdxrax6RWfGfzYhzYiLXfLCnkptx81xh-IeQanO"
+  },
+  {
+    "id": 3,
+    "name": "Premium Stock Assets",
+    "badge": "New",
+    "description": "Access millions of royalty-free photos, videos, and graphics for your projects.",
+    "price": 19,
+    "feature1": "10M+ assets",
+    "feature2": "Commercial use",
+    "feature3": "No attribution",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu67bxd6mY4b1llgh8ur2DierJTJNRs6jjkCrbc_n_HMXvTApn"
+  },
+  {
+    "id": 4,
+    "name": "Automation Toolkit",
+    "badge": "Popular",
+    "description": "Automate repetitive tasks and streamline your workflow with powerful tools.",
+    "price": 79,
+    "feature1": "50+ automations",
+    "feature2": "AI processes",
+    "feature3": "Custom workflows",
+    "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5jXM0GJrMvQDKa7LufWKWK-x8giv7ROQkFjoig-cKMWGpQoN7"
+  },
+  {
+    "id": 5,
+    "name": "Resume Builder Pro",
+    "badge": "New",
+    "description": "Create professional resumes and cover letters that land interviews.",
+    "price": 15,
+    "feature1": "100+ templates",
+    "feature2": "ATS optimization",
+    "feature3": "Export to PDF",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIdFU_Z7rYUHLnAtH5M0Tyu8FfSYVASW85Rw&s"
+  },
+  {
+    "id": 6,
+    "name": "Social Media Content Kit",
+    "badge": "Best Seller",
+    "description": "Complete toolkit for creating engaging social media content across all platforms.",
+    "price": 39,
+    "feature1": "5000+ assets",
+    "feature2": "Scheduler included",
+    "feature3": "Analytics dashboard",
+    "image": "https://cdn.vectorstock.com/i/1000v/31/67/social-media-logo-template-vector-30543167.jpg"
+  }
+]
